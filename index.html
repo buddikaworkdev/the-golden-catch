@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Golden Catch</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Roboto+Slab:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1 id="gameTitle">The Golden Catch</h1>
+
+    <div id="topControls">
+        <button id="pauseBtn">⏸ Pause</button>
+        <button id="resumeBtn" style="display: none;">▶ Resume</button>
+        <button id="settingsBtn">⚙️ Settings</button>
+    </div>
+
+    <canvas id="gameCanvas" width="400" height="500"></canvas>
+    <p class="instructions">Use Left & Right Arrow Keys to move | Space to Pause/Resume | Enter for Confirm</p>
+
+    <div id="confirmModal">
+        <p>Changing difficulty will restart the game.<br>Are you sure?</p>
+        <button id="confirmYes">Yes</button>
+        <button id="confirmNo">No</button>
+    </div>
+
+    <div id="resetConfirmModal">
+        <p style="color: #e74c3c; font-size: 20px;">⚠️ WARNING ⚠️</p>
+        <p>This will erase your High Score and<br>reset all settings. Are you sure?</p>
+        <button id="resetYes">Yes, Erase</button>
+        <button id="resetNo">Cancel</button>
+    </div>
+
+    <div id="settingsModal">
+        <h2>Game Settings</h2>
+
+        <label>Player Speed: </label>
+        <input type="range" id="speedRange" min="2" max="15" value="5">
+        <br><br>
+
+        <label>Difficulty: </label>
+        <select id="difficultySelect">
+            <option value="easy">Easy</option>
+            <option value="medium" selected>Medium</option>
+            <option value="hard">Hard</option>
+        </select>
+        <br><br>
+
+        <button id="resetSettingsBtn">Reset All Data</button>
+        <button id="closeSettings">Close & Resume</button>
+    </div>
+
+    <footer>
+        <div class="footer-logo">
+            <span class="logo-box"><span class="char-b">B</span><span class="char-s">S</span></span>
+            <span class="logo-text">BUDDIKA<span class="red-dot">.</span></span>
+        </div>
+        <div class="footer-copyright">
+            © 2026 Buddika. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="game.js"></script>
+</body>
+
+</html>
